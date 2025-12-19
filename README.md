@@ -5,8 +5,7 @@ Recent versions of the CCXT library throw a `NotSupported` error when trying to 
 **Error Message:**
 > `NotSupported: binance testnet/sandbox mode is not supported for futures anymore`
 ## 🛠️ The Solution (Workaround)
-This repository provides a "monkey-patch" solution that bypasses CCXT's internal deprecated checks. It overrides the critical [fetch_balance](cci:1://file:///c:/Antigravity/workspace/Hummingbot/professional_ccxt_trading_system/core/exchanges/exchange_factory.py:204:24-292:39) and [fetch_ticker](cci:1://file:///c:/Antigravity/workspace/Hummingbot/professional_ccxt_trading_system/core/exchanges/exchange_factory.py:299:24-325:39) methods with custom implementations that talk directly to the Binance Testnet API.
-**Author:** Shared via Antigravity Agent  
+This repository provides a "monkey-patch" solution that bypasses CCXT's internal deprecated checks. It overrides the critical [fetch_balance] methods with custom implementations that talk directly to the Binance Testnet API. 
 **Status:** Works with CCXT v4+ (Dec 2025)
 ## 🧩 How It Works
 ### 1. Orphaned Endpoints Handling
